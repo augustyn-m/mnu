@@ -6,6 +6,8 @@ with upstream updates through commit
 It reads newline-separated items from standard input and prints the selected
 item to standard output.
 
+![mnu vertical list with matched text and high priority items](docs/screenshot.png)
+
 Matched text highlighting, high priority items, and password input are built
 into the source. No patches need to be applied.
 
