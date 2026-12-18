@@ -12,11 +12,11 @@ static const char *colors[SchemeLast][2] = {
 	/* Highlight backgrounds are inherited from the item state. */
 	/*                         fg         bg       */
 	[SchemeNorm]          = { "#d8d8d8", "#101010" },
-	[SchemeSel]           = { "#d8d8d8", "#34302d" },
-	[SchemeSelHighlight]  = { "#ffc799", "#34302d" },
-	[SchemeNormHighlight] = { "#ffc799", "#101010" },
-	[SchemeOut]           = { "#90b99f", "#101010" },
-	[SchemeOutHighlight]  = { "#ffc799", "#101010" },
+	[SchemeSel]           = { "#d8d8d8", "#332f42" },
+	[SchemeSelHighlight]  = { "#bd93f9", "#332f42" },
+	[SchemeNormHighlight] = { "#bd93f9", "#101010" },
+	[SchemeOut]           = { "#7ee787", "#101010" },
+	[SchemeOutHighlight]  = { "#bd93f9", "#101010" },
 	[SchemeHp]            = { "#d8d8d8", "#101010" }
 };
 /* -l option; if nonzero, mnu uses vertical list with given number of lines */
